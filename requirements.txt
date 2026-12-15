@@ -1,0 +1,5 @@
+torch>=2.2
+transformers>=4.51
+huggingface-hub>=0.24
+safetensors>=0.4
+wsl-theta
